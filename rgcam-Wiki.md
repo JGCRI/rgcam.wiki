@@ -1,4 +1,4 @@
-# # rgcam Resources
+## rgcam Resources
 
-* [Commonly encountered error messages](error-messages)
+* [Commonly encountered error messages](Commonly-encountered-error-messages)
 
